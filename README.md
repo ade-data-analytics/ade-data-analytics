@@ -54,7 +54,7 @@ Analyzed retail transactions to identify revenue trends, top-selling products, c
 ---
 
 ⭐ *Thanks for visiting my profile! Feel free to explore my projects.*  
-## Hi there 👋
+
 
 <!--
 **ade-data-analytics/ade-data-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
