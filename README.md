@@ -48,8 +48,8 @@ Analyzed retail transactions to identify revenue trends, top-selling products, c
 
 ## 📫 Connect With Me  
 - **GitHub:** https://github.com/ade-data-analytics  
-- **Email:** *(add your email here)*  
-- **LinkedIn:** *(optional — I can help you write a professional LinkedIn bio)*  
+- **Email:** *aminullahiabdulkabir170@gmail.com*  
+- **LinkedIn:** *www.linkedin.com/in/abdulkabir-aminullahi-769695261*  
 
 ---
 
